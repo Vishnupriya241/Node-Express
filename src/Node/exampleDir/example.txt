@@ -1,0 +1,2 @@
+Hello, this is a writable stream example.
+Writing data to a file using streams in Node.js.
